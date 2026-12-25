@@ -1,17 +1,17 @@
 [component]
 name = "SigmaOS-task-scheduler"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "Task scheduler — cron-style recurring jobs and at-style one-shot jobs with persistent job store (cron/systemd-timer-inspired)"
 upstream = []
 
 [contract]
-provides = ["component"]
-depends_on = []
+provides = ["sigmaos-task-scheduler"]
+depends_on = ["SigmaOS-system"]
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Beta"
+test_evidence = "18 tests: cron parse/next-run, at-jobs, run_due/dry-run/disable/recompute; CLI e2e verified"
+next_milestone = "systemd timer/calendar integration, job output capture, persistence across daemon restart"
