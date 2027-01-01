@@ -22,3 +22,16 @@ atomic JSON persistence · full `--json` CLI.
 
 `cron`/`model`/`state`/`runner`/`manager` modules; `Clock`+`Runner` traits
 isolate time and process spawning for deterministic tests.
+
+<!-- sigmaos-whats-next:begin -->
+
+## What's next
+
+- **Declared maturity:** `Beta`
+- **Next milestone:** systemd timer/calendar integration, job output capture, persistence across daemon restart
+- **Test evidence:** 18 tests: cron parse/next-run, at-jobs, run_due/dry-run/disable/recompute; CLI e2e verified
+- Declared next milestone: systemd timer/calendar integration, job output capture, persistence across daemon restart
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
+<!-- sigmaos-whats-next:end -->
