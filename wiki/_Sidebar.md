@@ -1,6 +1,7 @@
 ## SigmaOS-task-scheduler
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-task-scheduler — Development Plan
 - [task-scheduler_Wiki](task-scheduler_Wiki.md) — SigmaOS-task-scheduler Component Wiki
 
 ## Fleet
