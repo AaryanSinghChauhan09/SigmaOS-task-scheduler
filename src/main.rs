@@ -1,3 +1,5 @@
+#![forbid(unsafe_code)]
+
 //! sigmaos-task-scheduler — cron/at job scheduler CLI.
 
 use std::path::PathBuf;
