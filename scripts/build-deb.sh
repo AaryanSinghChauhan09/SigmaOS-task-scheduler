@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-task-scheduler"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-task-scheduler" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos_task_scheduler" \
         "${STAGE}/usr/bin/sigmaos-task-scheduler"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-task-scheduler/copyright"
